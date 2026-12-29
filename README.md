@@ -1,5 +1,7 @@
 # quick-launch
 
+> **This repository has moved.** quick-launch now lives in [Technet99m/rice](https://github.com/Technet99m/rice/tree/main/quick-launch), together with the rest of the desktop. This one is archived and gets no updates.
+
 A lightweight app launcher with a built-in calculator, made with [Quickshell](https://quickshell.outfoxxed.me/). It replaces vicinae for launching apps and quick calculations, and follows the colors set by [theme-switch](https://github.com/Technet99m/theme-switch).
 
 It stays running with a hidden window and uses about 60 MB of memory (PSS). Vicinae's processes used about 160 MB on the same machine.
